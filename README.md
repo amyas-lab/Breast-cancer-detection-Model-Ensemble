@@ -37,7 +37,7 @@ To run the project, ensure you have Python installed along with the required lib
    ```
 3. Open the Jupyter notebook to view the pipeline:
    ```bash
-   jupyter notebook ML4DS_240166_Assignment4_notebook-2.ipynb
+   jupyter notebook breast_cancer_detection.ipynb
    ```
    
 ## Results
